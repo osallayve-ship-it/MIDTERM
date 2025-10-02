@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services — Emperor Yve Pilot</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <div class="logo"><span class="spark">EY</span> Emperor Yve Pilot</div>
+    <nav><ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="extra.html">Gallery</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main class="container">
+  <section class="card">
+    <h1>Pilot Menu (Price per star)</h1>
+    <div class="services-list">
+      <div class="service"><h3>Epic</h3><p>₱10 per star</p></div>
+      <div class="service"><h3>Legend</h3><p>₱15 per star</p></div>
+      <div class="service"><h3>Mythic</h3><p>₱20 per star</p></div>
+      <div class="service"><h3>Mythical Honor</h3><p>₱30 per star</p></div>
+      <div class="service"><h3>Mythical Glory</h3><p>₱40 per star</p></div>
+      <div class="service"><h3>Mythical Immortal</h3><p>₱50 per star</p></div>
+    </div>
+
+    <h2 style="margin-top:12px">Quick Price Calculator</h2>
+    <form onsubmit="return calculateCost()">
+      <label for="tier">Select Tier</label>
+      <select id="tier">
+        <option value="epic">Epic</option>
+        <option value="legend">Legend</option>
+        <option value="mythic">Mythic</option>
+        <option value="mythical-honor">Mythical Honor</option>
+        <option value="mythical-glory">Mythical Glory</option>
+        <option value="mythical-immortal">Mythical Immortal</option>
+      </select>
+      <label for="stars">Number of Stars to boost</label>
+      <input id="stars" type="number" min="0" placeholder="e.g., 3">
+      <button type="submit">Calculate</button>
+    </form>
+    <p style="margin-top:8px">Total: <strong id="total">₱ 0</strong></p>
+  </section>
+  <div class="footer">© 2025 Emperor Yve — ML Pilot Service</div>
+</main>
+</body>
+</html>
